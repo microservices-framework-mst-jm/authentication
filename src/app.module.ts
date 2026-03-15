@@ -8,6 +8,7 @@ import { RolesModule } from './modules/roles/roles.module';
 import { PermissionsModule } from './modules/permissions/permissions.module';
 import databaseConfig from './config/database.config';
 import { UserGroupsModule } from './modules/user-groups/user-groups.module';
+import { DynamicAttributesModule } from './modules/dynamic-attributes/dynamic-attributes.module';
 
 @Module({
   imports: [
@@ -34,8 +35,9 @@ import { UserGroupsModule } from './modules/user-groups/user-groups.module';
     UserGroupsModule,
     RolesModule,
     PermissionsModule,
+    DynamicAttributesModule,
   ],
-  controllers: [AppController],
-  providers: [AppService],
+  controllers: [AppController, ],
+  providers: [AppService, ],
 })
 export class AppModule {}
